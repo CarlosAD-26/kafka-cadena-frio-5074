@@ -1,0 +1,4 @@
+GROUP              TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+grupo-alertas-frio telemetria-frio 0          -               0               -               rdkafka-a2120997-8428-4c1f-8dad-71ab626072ff /172.20.0.1     rdkafka
+grupo-alertas-frio telemetria-frio 1          -               0               -               rdkafka-a2120997-8428-4c1f-8dad-71ab626072ff /172.20.0.1     rdkafka
+grupo-alertas-frio telemetria-frio 2          -               0               -               rdkafka-e21a1851-b91e-4131-80d0-6f5a74568467 /172.20.0.1     rdkafka
