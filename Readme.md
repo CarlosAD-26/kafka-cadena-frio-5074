@@ -1,8 +1,5 @@
 # Migración de Ingestión Batch a Event Streaming con Apache Kafka 4.0 (KRaft)
 
-**Ciclo / Especialización:** Curso de Especialización en Inteligencia Artificial y Big Data (RD 279/2021)  
-**Módulo Profesional:** 5074 - Sistemas de Big Data  
-**Resultados de Aprendizaje:** RA1 (Caracterización y evaluación de plataformas) y RA4 (Almacenamiento, disponibilidad e integridad)  
 **Caso de Uso:** FríoSur Logística S. L. — Monitorización en tiempo real de la cadena de frío ($> -18.0\,^\circ\text{C}$)
 
 ---
@@ -102,14 +99,7 @@ Con esta configuración, los scripts locales en Python continúan conectándose 
 
 ## 4. Referencias
 
-[1] España, «Real Decreto 279/2021, de 20 de abril, por el que se establece el Curso de Especialización en Inteligencia Artificial y Big Data y se fijan los aspectos básicos del currículo», *Boletín Oficial del Estado*, núm. 113, 12 de mayo de 2021. [En línea]. Disponible en: https://www.boe.es/eli/es/rd/2021/04/20/279
 
-[2] Apache Software Foundation, «Apache Kafka 4.0 Documentation», *Apache Kafka*. [En línea]. Disponible en: https://kafka.apache.org/documentation/
+[1] Apache Software Foundation, «Apache Kafka 4.0 Documentation», *Apache Kafka*. [En línea]. Disponible en: https://kafka.apache.org/documentation/
 
-[3] Apache Software Foundation, «HDFS Architecture Guide», *Apache Hadoop Documentation*. [En línea]. Disponible en: https://hadoop.apache.org/docs/stable/hadoop-project-dist/hadoop-hdfs/HdfsDesign.html
-
-[4] K. Shvachko, H. Kuang, S. Radia, y R. Chansler, «The Hadoop Distributed File System», en *2010 IEEE 26th Symposium on Mass Storage Systems and Technologies (MSST)*, Incline Village, NV, EE. UU., mayo de 2010, págs. 1-10, doi: 10.1109/MSST.2010.5496972. [En línea]. Disponible en: https://pages.cs.wisc.edu/~akella/CS838/F15/838-CloudPapers/hdfs.pdf
-
-[5] J. Kreps, N. Narkhede, y J. Rao, «Kafka: a Distributed Messaging System for Log Processing», en *Proceedings of the NetDB Workshop*, Atenas, Grecia, 2011. [En línea]. Disponible en: https://pages.cs.wisc.edu/~akella/CS744/F17/838-CloudPapers/Kafka.pdf
-
-[6] M. Armbrust *et al.*, «Structured Streaming: A Declarative API for Real-Time Applications in Apache Spark», en *Proceedings of the 2018 International Conference on Management of Data (SIGMOD '18)*, Houston, TX, EE. UU., jun. 2018, págs. 601-613, doi: 10.1145/3183713.3190664. [En línea]. Disponible en: https://dl.acm.org/doi/epdf/10.1145/3183713.3190664
+[2] Apache Software Foundation, «HDFS Architecture Guide», *Apache Hadoop Documentation*. [En línea]. Disponible en: https://hadoop.apache.org/docs/stable/hadoop-project-dist/hadoop-hdfs/HdfsDesign.html
